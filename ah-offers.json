@@ -1,25 +1,34 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "PrijsProfeet",
   "retailer": "AH",
   "offers": [
     {
-      "ingredient": "wortel",
-      "product": "AH Winterpeen",
-      "discount": 0.288,
-      "valid_from": "2026-12-07",
-      "valid_until": "2026-12-13",
-      "price": 0.99,
-      "original_price": 1.39
+      "ingredient": "avocado",
+      "product": "AH Avocado",
+      "discount": 0.329,
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-20",
+      "price": 1.0,
+      "original_price": 1.49
+    },
+    {
+      "ingredient": "pesto",
+      "product": "AH Groene pesto",
+      "discount": 0.331,
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-20",
+      "price": 2.0,
+      "original_price": 2.99
     },
     {
       "ingredient": "gehakt",
-      "product": "AH Gemengd gehakt",
-      "discount": 0.501,
-      "valid_from": "2026-12-07",
-      "valid_until": "2026-12-13",
-      "price": 2.29,
-      "original_price": 4.59
+      "product": "AH Rundergehakt",
+      "discount": 0.154,
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-20",
+      "price": 4.49,
+      "original_price": 5.31
     }
   ]
 }
