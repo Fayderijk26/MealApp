@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "source": "PrijsProfeet",
   "retailer": "AH",
   "offers": [
@@ -24,11 +24,11 @@
     {
       "ingredient": "gehakt",
       "product": "AH Rundergehakt",
-      "discount": 0.154,
+      "discount": 0.151,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-20",
       "price": 4.49,
-      "original_price": 5.31
+      "original_price": 5.29
     }
   ]
 }
