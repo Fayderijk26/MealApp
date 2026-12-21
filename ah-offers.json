@@ -1,34 +1,16 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "PrijsProfeet",
   "retailer": "AH",
   "offers": [
     {
-      "ingredient": "avocado",
-      "product": "AH Avocado",
-      "discount": 0.329,
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-20",
-      "price": 1.0,
-      "original_price": 1.49
-    },
-    {
-      "ingredient": "pesto",
-      "product": "AH Groene pesto",
-      "discount": 0.331,
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-20",
-      "price": 2.0,
-      "original_price": 2.99
-    },
-    {
-      "ingredient": "gehakt",
-      "product": "AH Rundergehakt",
-      "discount": 0.151,
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-20",
-      "price": 4.49,
-      "original_price": 5.29
+      "ingredient": "zalm",
+      "product": "AH Zalmfilet",
+      "discount": 0.25,
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-27",
+      "price": 4.19,
+      "original_price": 5.59
     }
   ]
 }
